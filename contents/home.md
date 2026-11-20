@@ -14,7 +14,7 @@ My research develops <strong>causal inference frameworks by integrating machine 
 
 I am deeply committed to open, reproducible, and replicable research. To this end, I upload SLURM-ready simulation scripts and empirical replication scripts alongside the core code to the GitHub repositories for each of my papers. 
 
-I will be available for interviews in the <strong>2026–2027 academic job market</strong>.  
+I am on the <strong>2026–2027 academic job market</strong>.  
 
 #### Email
 sami.abdurahman[at]torontomu.ca
