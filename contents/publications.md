@@ -6,6 +6,8 @@
 
 - <strong> The Information Content of High-Dimensional Order Flows in Global Natural Gas Futures; </strong> in progress, with Nikola Gradojevic.
 
+- <strong> Quasi-Bayesian Inference via Stochastic Gradient Langevin Dynamics; </strong> in progress. [[GitHub Repository](https://github.com/samiabd8/lte_sgld)]
+
 - <strong> Off-Policy Evaluation in Directed Search Models via Double Reinforcement Learning; </strong> in progress, with Kevin Fawcett & Zisheng Chen.
 
 - Retail Mistiming Versus Institutional Access: A Structural Counterfactual; with Kevin Fawcett, Zisheng Chen, & Yasser El-Ahmar (paused).
